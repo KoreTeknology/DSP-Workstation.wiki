@@ -1,0 +1,3 @@
+Welcome to the DSP-Workstation wiki!
+
+Step by step process of creating this plugin...
