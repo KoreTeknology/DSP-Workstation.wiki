@@ -10,7 +10,8 @@ This project was launched after 1 years of learning C ++ and the JUCE framework,
 So, here we are. The initial step is for me to define precisely the objectives and timeline of such development project.
 
 ### Objectives
-The main goal is to combine various effects into a single modular chaining plugin. The plugin will have a pre-loaded package of FX and presets, in the sens of future expansions can be added, once the plugin will be done. The project will include at start a small serie of "FX" (Filters, Reverb, Delay, Saturation, Compressor, Limiter,etc..), a screen with various windows and some visual feedback. Also, the plugin must be controlled by external midi signals.
+The main goal is to combine various effects into a single modular chaining plugin. The plugin will have a pre-loaded package of FX and presets, in the sens of future expansions can be added, once the plugin will be done. The project will include at start a small serie of "FX" (Filters, Reverb, Delay, Saturation, Compressor, Limiter,etc..), a screen with various windows and some visual feedback. Also, the plugin must be controlled by external midi signals. The Engine must support up to 4 audio in/out, as this plugin will also work in standalone mode.
+
 ...
 
 ### Timeline
